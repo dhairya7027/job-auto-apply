@@ -1,0 +1,17 @@
+HELP.md
+target/
+.mvn/
+
+### Local / sensitive ###
+profile.json
+*.pdf
+node_modules/
+
+### Local application data ###
+data/pending-answers.json
+data/unanswered-ledger.json
+data/workday-accounts.json
+discovered-boards.json
+artifacts/
+*.log
+*.png
